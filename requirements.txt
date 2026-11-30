@@ -1,5 +1,5 @@
-# Pinned to the versions used in the group's Colab run (notebook section 0)
+# Versions from the group's Colab run; pandas allows newer because Streamlit Cloud runs Python 3.14
 streamlit==1.67.0
 yfinance==1.8.0
-pandas==2.2.3
+pandas>=2.3.3
 numpy==2.4.6
