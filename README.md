@@ -27,12 +27,12 @@ The app shows the cumulative performance of the strategy and the benchmark (both
 pip install -r requirements.txt
 streamlit run app.py
 ```
-Requires Python 3.11 or later and an internet connection (data is downloaded from Yahoo Finance when the app starts, then cached).
+Requires Python 3.11 or later (the deployed app runs on Python 3.14) and an internet connection (data is downloaded from Yahoo Finance when the app starts, then cached).
 
 ## Files
 - `app.py` — the Streamlit interface
 - `strategy.py` — data download, backtest and performance measures; identical to the notebook
-- `requirements.txt` — dependencies, pinned to the versions used in the notebook run
+- `requirements.txt` — dependencies, pinned to the versions used in the notebook run, except pandas: Streamlit Community Cloud runs Python 3.14, for which pandas 2.2.3 (the Colab version) has no ready-made package, so the app uses pandas 2.3.3 or later. The app was tested with pandas 2.3.3 and 3.1 and gives the same numbers as the notebook.
 
 ## Data
 Yahoo Finance via the `yfinance` package: daily closes adjusted for splits and dividends, converted to month-end closes. The risk-free rate is BIL's monthly total return. No data files are stored in this repository. Yahoo Finance data is unofficial and can be revised.
