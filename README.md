@@ -3,7 +3,7 @@
 Interactive companion to our investor prospectus for **2270 Financial Modeling** (NOVA SBE).
 
 **Live app:** https://trend-guarded-growth.streamlit.app
-**Group:** [Moodle group name] — Julia, Lucie, Pascal, Kaja, Cedric, Constantin
+**Group:** Group CL — Julia, Lucie, Pascal, Kaja, Cedric, Constantin
 
 ## The strategy
 A monthly trend-following allocation to four equity ETFs: SPY (US equities), EFA (developed markets outside the US), EEM (emerging markets) and VNQ (US real estate), 25% each. At each month-end, an ETF is held for the next month only if its price is above its 10-month moving average; otherwise its 25% slice moves to BIL (1-3 month US T-bills). Holdings are reset to target every month, and each trade costs 0.10% of the value traded.
