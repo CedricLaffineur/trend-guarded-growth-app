@@ -1,6 +1,5 @@
-streamlit>=1.38
-yfinance>=0.2.50
-pandas>=2.2
-numpy>=1.26
-statsmodels>=0.14
-matplotlib>=3.8
+# Pinned to the versions used in the group's Colab run (notebook section 0)
+streamlit==1.67.0
+yfinance==1.8.0
+pandas==2.2.3
+numpy==2.4.6
